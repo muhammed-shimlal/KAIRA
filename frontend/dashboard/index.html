@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1920, initial-scale=1.0">
+    <title>KAIRA TV Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Background overlay for glass effects -->
+    <div id="background-layer"></div>
+
+    <!-- Status Bar -->
+    <div id="status-bar">
+        <div class="status-left">
+            <span id="connection-status" class="offline">Offline</span>
+        </div>
+        <div class="status-right">
+            <span id="language-indicator">EN</span>
+            <span id="volume-indicator">Volume: 50%</span>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main id="dashboard-container">
+        <!-- AI Avatar & Visualizer Section -->
+        <section id="ai-section">
+            <div id="ai-avatar" class="state-offline">
+                <div class="orb"></div>
+                <div class="ring"></div>
+            </div>
+            <div id="voice-visualizer" class="hidden">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <div id="speech-text">Waiting for backend...</div>
+        </section>
+
+        <!-- Dynamic Content Layout Area -->
+        <section id="dynamic-layout" class="layout-default">
+            <!-- Cards will be dynamically injected here by the renderer -->
+            <div id="cards-container"></div>
+        </section>
+    </main>
+
+    <!-- Hidden Audio Player -->
+    <audio id="tv-audio-player" class="hidden"></audio>
+
+    <!-- Scripts -->
+    <script src="js/audio_player.js"></script>
+    <script src="js/components/avatar.js"></script>
+    <script src="js/layout_engine.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/websocket.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

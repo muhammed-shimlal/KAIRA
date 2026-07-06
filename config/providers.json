@@ -1,0 +1,96 @@
+{
+  "ai": {
+    "default": "groq",
+    "health_interval_seconds": 60,
+    "timeout_seconds": 30,
+    "retry_policy": {
+      "max_retries": 3,
+      "backoff_factor": 2.0
+    },
+    "providers": {
+      "groq": {
+        "enabled": true,
+        "priority": "PRIMARY"
+      },
+      "deepseek": {
+        "enabled": true,
+        "priority": "SECONDARY"
+      },
+      "gemini": {
+        "enabled": true,
+        "priority": "FALLBACK"
+      },
+      "openai": {
+        "enabled": false,
+        "priority": "DISABLED"
+      },
+      "mistral": {
+        "enabled": true,
+        "priority": "secondary",
+        "timeout": 60,
+        "retry": 3
+      }
+    }
+  },
+  "speech": {
+    "default": "sarvam",
+    "health_interval_seconds": 60,
+    "timeout_seconds": 30,
+    "retry_policy": {
+      "max_retries": 3,
+      "backoff_factor": 2.0
+    },
+    "providers": {}
+  },
+  "search": {
+    "default": "google",
+    "health_interval_seconds": 60,
+    "timeout_seconds": 30,
+    "retry_policy": {
+      "max_retries": 3,
+      "backoff_factor": 2.0
+    },
+    "providers": {
+      "google": { "enabled": true, "priority": "PRIMARY" },
+      "tavily": { "enabled": true, "priority": "SECONDARY" },
+      "brave": { "enabled": true, "priority": "FALLBACK" }
+    }
+  },
+  "knowledge": {
+    "default": "wikipedia",
+    "health_interval_seconds": 60,
+    "timeout_seconds": 30,
+    "retry_policy": {
+      "max_retries": 3,
+      "backoff_factor": 2.0
+    },
+    "providers": {
+      "wikipedia": { "enabled": true, "priority": "PRIMARY" }
+    }
+  },
+  "maps": {
+    "default": "googlemaps",
+    "health_interval_seconds": 60,
+    "timeout_seconds": 30,
+    "retry_policy": {
+      "max_retries": 3,
+      "backoff_factor": 2.0
+    },
+    "providers": {
+      "googlemaps": { "enabled": true, "priority": "PRIMARY" },
+      "openstreetmap": { "enabled": true, "priority": "SECONDARY" }
+    }
+  },
+  "media": {
+    "default": "youtube",
+    "health_interval_seconds": 60,
+    "timeout_seconds": 30,
+    "retry_policy": {
+      "max_retries": 3,
+      "backoff_factor": 2.0
+    },
+    "providers": {
+      "youtube": { "enabled": true, "priority": "PRIMARY" }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_forest_green">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/activity_padding">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Settings"
+            android:textColor="@color/accent_gold"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText android:id="@+id/etBackendIp" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Backend IP" android:textColor="@color/text_white"/>
+        <EditText android:id="@+id/etBackendPort" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Backend Port" android:textColor="@color/text_white" android:inputType="number"/>
+        <CheckBox android:id="@+id/cbHttps" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Use HTTPS / WSS" android:textColor="@color/text_white"/>
+        
+        <EditText android:id="@+id/etNodeName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Node Name" android:textColor="@color/text_white"/>
+        <EditText android:id="@+id/etRoomName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Room Name" android:textColor="@color/text_white"/>
+        <EditText android:id="@+id/etLanguage" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Language" android:textColor="@color/text_white"/>
+        
+        <EditText android:id="@+id/etHeartbeat" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Heartbeat Interval (ms)" android:textColor="@color/text_white" android:inputType="number"/>
+        <EditText android:id="@+id/etReconnect" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Reconnect Interval (ms)" android:textColor="@color/text_white" android:inputType="number"/>
+        <EditText android:id="@+id/etSampleRate" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Audio Sample Rate" android:textColor="@color/text_white" android:inputType="number"/>
+        <EditText android:id="@+id/etChunkSize" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Audio Chunk Size" android:textColor="@color/text_white" android:inputType="number"/>
+        <EditText android:id="@+id/etVadThreshold" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Voice Threshold" android:textColor="@color/text_white" android:inputType="number"/>
+
+        <CheckBox android:id="@+id/cbAutoStart" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Auto Start" android:textColor="@color/text_white"/>
+        <CheckBox android:id="@+id/cbAutoReconnect" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Auto Reconnect" android:textColor="@color/text_white"/>
+        <CheckBox android:id="@+id/cbDebugLogs" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Enable Debug Logs" android:textColor="@color/text_white"/>
+        <CheckBox android:id="@+id/cbWakeLock" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Keep WakeLock" android:textColor="@color/text_white"/>
+
+        <Button android:id="@+id/btnSave" style="@style/KairaButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/btn_save"/>
+        <Button android:id="@+id/btnRestore" style="@style/KairaButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Restore Defaults"/>
+
+    </LinearLayout>
+</ScrollView>

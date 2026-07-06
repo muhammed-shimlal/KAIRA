@@ -1,0 +1,32 @@
+{
+    "request_id": "req-12345",
+    "session_id": "ses-12345",
+    "device_id": "tv-dashboard-1",
+    "timestamp": 1690000000.0,
+    "language": "en",
+    "safety_status": "Allowed",
+    "speech_text": "It is currently 15 degrees and raining in London.",
+    "speech_audio_reference": null,
+    "dashboard_layout": {
+        "layout_type": "WeatherLayout",
+        "description": "Weather specific grid",
+        "requires_full_screen": false
+    },
+    "dashboard_cards": [
+        {
+            "type": "WeatherCard",
+            "id": "card-1",
+            "title": "Current Weather",
+            "temperature": 15.0,
+            "condition": "Rain",
+            "location": "London",
+            "icon_id": "rain-01"
+        },
+        {
+            "type": "TextCard",
+            "id": "card-2",
+            "title": "Forecast Summary",
+            "text": "Expect heavy rain for the next 2 hours. Highs of 16°C."
+        }
+    ]
+}

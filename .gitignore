@@ -1,0 +1,79 @@
+# Python
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+
+venv/
+.env/
+.venv/
+
+# Environment Files
+
+.env
+.env.*
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
+
+# Logs
+
+logs/
+*.log
+
+# SQLite
+
+*.sqlite3
+*.db
+*.sqlite
+
+# Cache
+
+.cache/
+.pytest_cache/
+
+# Node
+
+node_modules/
+
+# Build
+
+dist/
+build/
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# Temporary
+
+*.tmp
+*.swp
+
+# Coverage
+
+.coverage
+htmlcov/
+
+# Secrets
+
+secrets.json
+credentials.json
+
+# API Keys
+
+config/private.json
+
+# Misc
+
+*.bak

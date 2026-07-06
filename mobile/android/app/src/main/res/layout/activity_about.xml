@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_forest_green">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/activity_padding"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="KAIRA"
+            android:textColor="@color/accent_gold"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+            
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Voice Satellite Node"
+            android:textColor="@color/text_white"
+            android:textSize="18sp"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView android:id="@+id/tvVersion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_gray" android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tvBuild" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_gray" android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tvAndroidVer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_gray" android:layout_marginBottom="24dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="License: MIT License" android:textColor="@color/text_white" android:layout_marginBottom="8dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Copyright © 2026 KAIRA AI" android:textColor="@color/text_white" android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,7 @@
+{
+  "enabled": [
+    "weather",
+    "timers",
+    "home_control"
+  ]
+}

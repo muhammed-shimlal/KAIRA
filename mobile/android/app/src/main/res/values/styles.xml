@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Holo.NoActionBar">
+        <item name="android:windowBackground">@color/bg_forest_green</item>
+        <item name="android:textColor">@color/text_white</item>
+    </style>
+    
+    <style name="KairaCard">
+        <item name="android:background">@color/card_bg</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:layout_margin">8dp</item>
+    </style>
+    
+    <style name="KairaButton" parent="@android:style/Widget.Holo.Button">
+        <item name="android:textColor">@color/accent_gold</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_forest_green">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/activity_padding">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/setup_title"
+            android:textColor="@color/accent_gold"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText android:id="@+id/etBackendIp" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Backend IP (e.g. 192.168.1.100)" android:textColor="@color/text_white" android:textColorHint="@color/text_gray" android:inputType="textUri"/>
+        <EditText android:id="@+id/etBackendPort" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Backend Port (e.g. 8000)" android:textColor="@color/text_white" android:textColorHint="@color/text_gray" android:inputType="number"/>
+        
+        <EditText android:id="@+id/etNodeName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Node Name" android:textColor="@color/text_white" android:textColorHint="@color/text_gray"/>
+        <EditText android:id="@+id/etRoomName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Room Name" android:textColor="@color/text_white" android:textColorHint="@color/text_gray"/>
+        <EditText android:id="@+id/etLanguage" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Language (e.g. en-US)" android:textColor="@color/text_white" android:textColorHint="@color/text_gray"/>
+
+        <CheckBox android:id="@+id/cbAutoStart" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Auto Start" android:textColor="@color/text_white"/>
+        <CheckBox android:id="@+id/cbAutoReconnect" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Auto Reconnect" android:textColor="@color/text_white"/>
+
+        <Button android:id="@+id/btnFinishSetup" style="@style/KairaButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Finish Setup"/>
+        
+        <TextView android:id="@+id/tvSetupStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textColor="@color/status_red" android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>

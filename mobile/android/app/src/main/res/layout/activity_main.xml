@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_forest_green">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/activity_padding">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="KAIRA Voice Satellite"
+            android:textColor="@color/accent_gold"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+            
+        <TextView android:id="@+id/tvAppVersion" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textColor="@color/text_gray" android:layout_marginBottom="16dp"/>
+
+        <!-- STATUS CARD -->
+        <LinearLayout
+            style="@style/KairaCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="System Status" android:textColor="@color/accent_gold" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvDevice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_white"/>
+            <TextView android:id="@+id/tvNode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_white"/>
+            <TextView android:id="@+id/tvRoom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_white"/>
+            <TextView android:id="@+id/tvBattery" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_white"/>
+            <TextView android:id="@+id/tvWifi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_white"/>
+            <TextView android:id="@+id/tvUptime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_white"/>
+        </LinearLayout>
+        
+        <!-- CONNECTION CARD -->
+        <LinearLayout
+            style="@style/KairaCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Connection" android:textColor="@color/accent_gold" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvBackendStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_white"/>
+            <TextView android:id="@+id/tvWsStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_white"/>
+            <TextView android:id="@+id/tvMicStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_white"/>
+            <TextView android:id="@+id/tvRecStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_white"/>
+            <TextView android:id="@+id/tvPackets" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_white"/>
+            <TextView android:id="@+id/tvLatency" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_white"/>
+            <TextView android:id="@+id/tvProviders" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_gray" android:textSize="12sp"/>
+        </LinearLayout>
+        
+        <!-- BUTTONS GRID -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="16dp">
+            
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnStart" style="@style/KairaButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/btn_start_service"/>
+                <Button android:id="@+id/btnStop" style="@style/KairaButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/btn_stop_service"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnReconnect" style="@style/KairaButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/btn_reconnect"/>
+                <Button android:id="@+id/btnSettings" style="@style/KairaButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/btn_settings"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnDiagnostics" style="@style/KairaButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/btn_diagnostics"/>
+                <Button android:id="@+id/btnLogs" style="@style/KairaButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/btn_logs"/>
+            </LinearLayout>
+            
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnTestMic" style="@style/KairaButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/btn_test_mic"/>
+                <Button android:id="@+id/btnSendHeartbeat" style="@style/KairaButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/btn_send_heartbeat"/>
+            </LinearLayout>
+            
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnTestBackend" style="@style/KairaButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/btn_test_backend"/>
+                <Button android:id="@+id/btnAbout" style="@style/KairaButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/btn_about"/>
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

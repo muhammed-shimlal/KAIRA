@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_forest_green">#05140A</color>
+    <color name="accent_gold">#FFD700</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_gray">#AAAAAA</color>
+    <color name="card_bg">#1AFFFFFF</color>
+    <color name="status_green">#00FF00</color>
+    <color name="status_red">#FF0000</color>
+    <color name="status_yellow">#FFFF00</color>
+    <color name="transparent">#00000000</color>
+</resources>

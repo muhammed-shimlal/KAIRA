@@ -1,0 +1,6 @@
+/* Main stylesheet for KAIRA frontend */
+body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    padding: 0;
+}
